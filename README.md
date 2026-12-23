@@ -11,6 +11,9 @@ A simple bot using ccxt library to trade on centralized exchanges (CEX) such as 
 - streamlit_app.py: A web dashboard built with Streamlit for visualizing trading performance, data analytics, and real-time monitoring.
 - webhook_receiver.py: A Flask-based webhook handler to automatically deploy code updates upon new commits.
 - Trading_ai.py: Provides AI-based analysis of market data using the OpenAI API to process and return structured JSON from files in the data folder.
+- ml_predict.py: Single-coin ML direction predictor (logistic regression / gradient boosting) with walk-forward evaluation, fees, baselines and a placebo test.
+- deriv_data.py: Downloads and caches funding rates (Hyperliquid, Binance) and Binance open interest / long-short metrics for ml_predict.py.
+- cross_section.py: Coin-ranking long/short backtest (factors and ML) with funding carry, fees, alpha/beta and a placebo test.
 
 ## Repository Map
 
@@ -26,6 +29,9 @@ Trading_bot/
 ├── Trading_tools.py
 ├── streamlit_app.py
 ├── Trading_ai.py
+├── ml_predict.py
+├── deriv_data.py
+├── cross_section.py
 └── webhook_receiver.py
 ```
 
